@@ -10,7 +10,7 @@
 -  I am Mouad, a belgian student learning Computer Science and Networks at school. I mainly use C++ for my personal projects.
 -  I am learning Networking and Administration.
 -  Used SDL and Raylib frameworks.
--  Loves low-level programming. 
+-  Likes low-level programming. 
 
 </hl>
 
@@ -30,7 +30,7 @@
 <hl>
 <p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,gitlab,docker,terraform,blender,cmake,mysql,qt,un&perline=8" />
+    <img src="https://skillicons.dev/icons?i=git,gitlab,docker,kubernetes,terraform,blender,cmake,mysql,un&perline=8" />
   </a>
 </p>
 
