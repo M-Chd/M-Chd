@@ -1,5 +1,3 @@
-Final-year Networks & Telecommunications student at ESI Brussels | Cisco, Network Security & IT Infrastructure | Seeking a 15-week internship from February 2027.
-</hl>
 <h2> Main skills </h2>
 <p>
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white">
