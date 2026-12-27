@@ -1,4 +1,4 @@
-Belgian student learning Computer Science and Networks at school. I mainly use C++ for my personal projects.
+Final-year Networks & Telecommunications student at ESI Brussels | Cisco, Network Security & IT Infrastructure | Seeking a 15-week internship from February 2027.
 </hl>
 <h2> Main skills </h2>
 <p>
